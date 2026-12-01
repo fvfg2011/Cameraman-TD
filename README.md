@@ -53,6 +53,10 @@ Paste this into your executor and run it while in the game.
 - Matches/hour, Coins/hour, Turkey Legs/hour, Exp/hour — settle into a stable rate the longer you play
 - Total Coins / Turkey Legs / Exp / Crates earned this session
 - Stats persist between teleports and can be reset at any time
+- **AFK Dashboard** toggle: full-screen dashboard with account, session timer, match status, map/mode/wave, macro progress, wins/losses/win rate and confirmed rewards earned this session
+  - Turns off 3D rendering while open to save resources; press **Return to game** (or switch the toggle off) to restore it
+  - Session data is saved per account on your device and survives teleports; **Reset AFK Session** starts it from zero
+  - Replaces the old **Black Screen** toggle from Misc (the same saved setting is reused)
 
 ## Interface
 
@@ -68,7 +72,7 @@ Paste this into your executor and run it while in the game.
 ## Notes
 
 - Settings, macros and stats are saved locally on your device (when your executor supports file access) and are kept between sessions and teleports — saved instantly on every change, not just on exit.
-- Trade Value prices come from a small self-hosted price cache that refreshes periodically from a [official value list](https://cameraman-td.vaultedvaluesx.com/value-list); if it's ever unreachable, the hub falls back to the last known prices instead of breaking.
+- Trade Value prices come from a small self-hosted price cache that refreshes periodically from a [official value list](https://cameraman-td.vaultedvaluesx.com/value-list), with unit names matched to the in-game names; if it's ever unreachable, the hub falls back to the last known prices instead of breaking.
 - Feedback and bug reports are welcome via Issues.
 
 first ever script build on Lumen Lib by Fvfg2011
