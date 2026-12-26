@@ -1,5 +1,7 @@
 # Camera TD Hub
 
+> **This project is no longer supported.** Camera TD Hub has been discontinued and will not receive any more updates. Running the script now only shows a notice window. The description below is kept for reference.
+
 A feature-rich hub for **Cameraman Tower Defense** on Roblox, with a custom UI built on [Lumen](https://github.com/fvfg2011/Lumen).
 
 ## Installation
